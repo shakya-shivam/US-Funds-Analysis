@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Raw & Processed Heavy Datasets (Keep GitHub light)
+data/raw/
+data/processed/
+*.csv
+
+# Rough / Scratchpad Notebooks
+scripts/explore.ipynb
+
+# Jupyter & Editor Checkpoints
+.ipynb_checkpoints/
+.vscode/
+
+# OS Junk Files (macOS & Windows)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / Credentials
+.env
