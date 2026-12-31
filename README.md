@@ -50,7 +50,7 @@ Aggregate medians are heavily influenced by Mutual Funds' larger bond and alloca
 
 ## Forensic Data Audit & Governance
 
-> **Deep-Dive Documentation:** For the complete statistical breakdown, methodology, and forensic data audit, read [`docs/key_insights.md`](docs/key_insights.md).
+> **Deep-Dive Documentation:** For the complete statistical breakdown, methodology, and forensic data audit, read [`docs/Key_Insights.md`](docs/Key_Insights.md).
 
 Rather than blindly aggregating raw Kaggle tables, source anomalies were audited and quarantined across all three tools:
 1. **Mutual Fund AUM Multi-Counting:** Multiple share classes of the same umbrella fund report identical total net assets—raw Mutual Fund `SUM(total_net_assets)` (`$116.94T`) is **excluded from all KPIs** and table totals.
